@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Conquistas - Clube do Jogo</title>
+
+    <link rel="stylesheet" href="conquistas.css">
+</head>
+
+<body>
+
+    <main class="achievements-page">
+
+        <header class="achievements-header">
+
+            <a href="javascript:history.back()" class="back-button">
+                ← Voltar
+            </a>
+
+            <h1>🏆 Conquistas</h1>
+
+            <p id="playerAchievementsTitle">
+                Conquistas do jogador
+            </p>
+
+        </header>
+
+
+        <section class="achievements-summary">
+
+            <div class="summary-card">
+                <strong id="totalAchievements">0</strong>
+                <span>Conquistas</span>
+            </div>
+
+            <div class="summary-card">
+                <strong id="bronzeCount">0</strong>
+                <span>🥉 Bronze</span>
+            </div>
+
+            <div class="summary-card">
+                <strong id="silverCount">0</strong>
+                <span>🥈 Prata</span>
+            </div>
+
+            <div class="summary-card">
+                <strong id="goldCount">0</strong>
+                <span>🥇 Ouro</span>
+            </div>
+
+            <div class="summary-card">
+                <strong id="platinumCount">0</strong>
+                <span>💎 Platina</span>
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             CONQUISTAS ACUMULATIVAS
+        ====================================================== -->
+
+        <section class="achievement-section">
+
+            <div class="section-title">
+                <h2>🏆 Conquistas Acumulativas</h2>
+
+                <p>
+                    Conquistas que acompanham o progresso da temporada.
+                </p>
+            </div>
+
+            <div
+                id="meritAchievements"
+                class="achievements-grid">
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             CONQUISTAS COMUNS
+        ====================================================== -->
+
+        <section class="achievement-section">
+
+            <div class="section-title">
+                <h2>🏅 Conquistas Comuns</h2>
+
+                <p>
+                    Conquistas não acumulativas.
+                </p>
+            </div>
+
+            <div
+                id="commonAchievements"
+                class="achievements-grid">
+            </div>
+
+        </section>
+
+
+        <!-- =====================================================
+             CONQUISTAS TEMÁTICAS
+        ====================================================== -->
+
+        <section class="achievement-section">
+
+            <div class="section-title">
+                <h2>🎉 Conquistas Temáticas</h2>
+
+                <p>
+                    Conquistas especiais de eventos do clube.
+                </p>
+            </div>
+
+            <div
+                id="thematicAchievements"
+                class="achievements-grid">
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="achievements.js"></script>
+    <script src="player-achievements.js"></script>
+    <script src="conquistas.js"></script>
+
+</body>
+
+</html>

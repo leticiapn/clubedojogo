@@ -1,0 +1,2066 @@
+/* =========================
+   CONFIGURAÇÕES GERAIS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+
+    font-family: Arial, sans-serif;
+
+    background: #101114;
+    color: #ffffff;
+}
+
+
+/* =========================
+   PÁGINA INICIAL
+========================= */
+
+.home {
+    width: 100%;
+    max-width: 1000px;
+
+    margin: 0 auto;
+    padding: 50px 20px;
+}
+
+
+/* =========================
+   BOAS-VINDAS
+========================= */
+
+.welcome {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.welcome h1 {
+    font-size: 34px;
+    font-weight: 700;
+}
+
+.welcome-divider {
+    width: 70%;
+    height: 1px;
+    margin: 25px auto 0;
+    background: #33343a;
+}
+
+
+/* =========================
+   MÊS ATUAL
+========================= */
+
+.month-section {
+    text-align: center;
+}
+
+#currentMonth {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #d7d7d7;
+}
+
+.current-season {
+    font-size: 16px;
+    color: #8f9198;
+    margin-bottom: 35px;
+}
+
+
+/* =========================
+   INFORMAÇÕES DO MÊS
+========================= */
+
+.month-info {
+    display: flex;
+
+    justify-content: center;
+    align-items: flex-start;
+
+    gap: 24px;
+}
+
+
+/* =========================
+   COLUNA LATERAL
+========================= */
+
+.month-side {
+    width: 265px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 16px;
+}
+
+
+/* =========================
+   CARD DO RANKING
+========================= */
+
+.ranking-card {
+    width: 100%;
+
+    padding: 24px;
+
+    background: #1a1b1f;
+
+    border: 1px solid #292a2f;
+
+    border-radius: 16px;
+
+    text-align: center;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.25);
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.ranking-card:hover {
+    transform: translateY(-4px);
+
+    border-color: #3a3b42;
+}
+
+
+/* =========================
+   TÍTULO DO RANKING
+========================= */
+
+.ranking-card h3 {
+    margin-bottom: 15px;
+
+    font-size: 19px;
+
+    font-weight: 600;
+}
+
+
+/* =========================
+   LISTA DO RANKING
+========================= */
+
+.ranking-list {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+
+/* =========================
+   JOGADORES RANKING
+========================= */
+
+.ranking-player {
+    display: flex;
+
+    align-items: center;
+
+    padding: 9px 10px;
+
+    background: #222328;
+
+    border: 1px solid #2c2d32;
+
+    border-radius: 10px;
+
+    font-size: 15px;
+
+    color: #e4e4e4;
+}
+
+
+/* Posição */
+
+.ranking-player span:first-child {
+    width: 25px;
+
+    flex-shrink: 0;
+
+    text-align: center;
+
+    font-size: 17px;
+}
+
+.ranking-player span:last-child {
+    flex: 1;
+
+    text-align: center;
+}
+
+
+/* =========================
+   CARDS
+========================= */
+
+.month-card {
+    width: 265px;
+
+    padding: 16px;
+
+    background: #1a1b1f;
+
+    border: 1px solid #292a2f;
+
+    border-radius: 16px;
+
+    text-align: center;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.25);
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.month-card:hover {
+    transform: translateY(-4px);
+
+    border-color: #3a3b42;
+}
+
+
+/* =========================
+   TÍTULOS DOS CARDS
+========================= */
+
+.month-card h3 {
+    margin-bottom: 15px;
+
+    font-size: 19px;
+
+    font-weight: 600;
+}
+
+
+/* =========================
+   TEXTO
+========================= */
+
+.month-card p {
+    font-size: 17px;
+
+    color: #e4e4e4;
+}
+
+
+/* =========================
+   CAPA DO JOGO
+========================= */
+
+#gameCover {
+    display: block;
+
+    width: 220px;
+    height: 270px;
+
+    object-fit: cover;
+
+    margin: 0 auto 15px;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+/* Tablets e telas menores */
+
+@media (max-width: 800px) {
+
+    .home {
+        padding: 40px 20px;
+    }
+
+    .month-info {
+        gap: 20px;
+    }
+
+    .month-card {
+        width: 100%;
+
+        max-width: 320px;
+    }
+
+    .month-side {
+        width: 100%;
+
+        max-width: 320px;
+    }
+}
+
+
+/* =========================
+   CELULARES
+========================= */
+
+@media (max-width: 600px) {
+
+    .home {
+        padding: 45px 15px;
+    }
+
+    .welcome {
+        margin-bottom: 25px;
+    }
+
+    .welcome h1 {
+        font-size: 40px;
+        line-height: 1.25;
+    }
+
+    .welcome-divider {
+        width: 85%;
+    }
+
+    #currentMonth {
+        font-size: 24px;
+    }
+
+    .current-season {
+        font-size: 15px;
+    }
+
+    .month-info {
+        flex-direction: column;
+
+        align-items: center;
+
+        gap: 20px;
+    }
+
+    .month-card {
+        width: 100%;
+
+        max-width: 360px;
+    }
+
+    #gameCover {
+        width: 170px;
+
+        height: 240px;
+    }
+
+
+    /* =========================
+       CARD DE MEMBROS
+    ========================= */
+
+    .home-navigation-card {
+        width: 100%;
+
+        max-width: 265px;
+
+        margin-top: 20px;
+    }
+
+}
+
+
+/* =========================
+   CELULARES PEQUENOS
+========================= */
+
+@media (max-width: 400px) {
+
+    .home {
+        padding: 25px 12px;
+    }
+
+    .welcome h1 {
+        font-size: 24px;
+    }
+
+    #currentMonth {
+        font-size: 22px;
+    }
+
+    .month-card {
+        padding: 20px 15px;
+    }
+
+    #gameCover {
+        width: 155px;
+
+        height: 220px;
+    }
+
+}
+
+
+/* =========================
+   PÁGINA DE JOGADORES
+========================= */
+
+.profiles-section {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 24px;
+
+    max-width: 554px;
+
+    margin: 0 auto;
+}
+
+
+/* =========================
+   CARDS DOS JOGADORES
+========================= */
+
+.profile-card {
+    display: block;
+
+    padding: 20px;
+
+    background: #1a1b1f;
+
+    border: 1px solid #292a2f;
+
+    border-radius: 16px;
+
+    text-align: center;
+
+    text-decoration: none;
+
+    color: #ffffff;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.25);
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.profile-card:hover {
+    transform: translateY(-4px);
+
+    border-color: #3a3b42;
+}
+
+
+/* =========================
+   FOTO DO JOGADOR
+========================= */
+
+.profile-image {
+    display: block;
+
+    width: 140px;
+    height: 140px;
+
+    object-fit: cover;
+
+    margin: 0 auto 18px;
+
+    border-radius: 50%;
+
+    border: 2px solid #292a2f;
+}
+
+
+/* =========================
+   NOME DO JOGADOR
+========================= */
+
+.profile-card h2 {
+    margin: 0;
+
+    font-size: 20px;
+
+    font-weight: 600;
+
+    color: #ffffff;
+}
+
+
+/* =========================
+   PONTOS
+========================= */
+
+.profile-card p {
+    font-size: 16px;
+
+    color: #8f9198;
+}
+
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media (max-width: 600px) {
+
+    .profiles-section {
+        grid-template-columns: 1fr;
+
+        width: 100%;
+
+        max-width: 360px;
+
+        gap: 20px;
+    }
+
+    .profile-card {
+        padding: 22px 20px;
+    }
+}
+
+
+/* =========================
+   PERFIL DO JOGADOR
+========================= */
+
+.player-profile {
+    width: 100%;
+
+    max-width: 850px;
+
+    margin: 0 auto;
+}
+
+
+/* =========================
+   CABEÇALHO DO JOGADOR
+========================= */
+
+.player-header {
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 35px;
+
+    padding: 25px;
+
+    background: #1a1b1f;
+
+    border: 1px solid #292a2f;
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+
+/* =========================
+   XP TOTAL
+========================= */
+
+.player-total-xp {
+    position: absolute;
+
+    top: 20px;
+
+    right: 25px;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    color: #8f9198;
+}
+
+
+/* =========================
+   FOTO DO JOGADOR
+========================= */
+
+.player-profile-image {
+    width: 150px;
+    height: 150px;
+
+    object-fit: cover;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    border: 2px solid #292a2f;
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+
+/* =========================
+   INFORMAÇÕES PRINCIPAIS
+========================= */
+
+.player-main-info {
+    flex: 1;
+}
+
+.player-main-info h2 {
+    margin-bottom: 6px;
+
+    font-size: 26px;
+
+    font-weight: 700;
+}
+
+#playerPrestige {
+    color: #8f9198;
+}
+
+
+/* =========================
+   XP
+========================= */
+
+.player-xp {
+    margin-top: 22px;
+}
+
+.xp-values {
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-bottom: 8px;
+
+    font-size: 15px;
+
+    color: #d7d7d7;
+}
+
+
+/* =========================
+   BARRA DE XP
+========================= */
+
+.xp-bar {
+    width: 100%;
+
+    height: 12px;
+
+    overflow: hidden;
+
+    background: #292a2f;
+
+    border-radius: 20px;
+}
+
+.xp-progress {
+    width: 0%;
+
+    height: 100%;
+
+    background: #ffffff;
+
+    border-radius: 20px;
+
+    transition:
+        width 0.4s ease;
+}
+
+#xpRemaining {
+    margin-top: 8px;
+
+    font-size: 13px;
+
+    color: #8f9198;
+}
+
+
+/* =========================
+   DISTRIBUIÇÃO DE XP
+========================= */
+
+.xp-distribution {
+    margin-top: 25px;
+
+    padding: 25px;
+
+    background: #1a1b1f;
+
+    border: 1px solid #292a2f;
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+.xp-distribution h2 {
+    margin-bottom: 25px;
+
+    font-size: 21px;
+}
+
+
+/* =========================
+   CATEGORIAS DE XP
+========================= */
+
+.xp-category {
+    margin-bottom: 20px;
+}
+
+.xp-category:last-child {
+    margin-bottom: 0;
+}
+
+.xp-category-header {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 8px;
+
+    font-size: 15px;
+
+    color: #d7d7d7;
+}
+
+.xp-category-header strong {
+    font-weight: 600;
+
+    color: #ffffff;
+}
+
+
+/* =========================
+   BARRAS DAS CATEGORIAS
+========================= */
+
+.category-bar {
+    width: 100%;
+
+    height: 9px;
+
+    overflow: hidden;
+
+    background: #292a2f;
+
+    border-radius: 20px;
+}
+
+.category-progress {
+    width: 0%;
+
+    height: 100%;
+
+    background: #ffffff;
+
+    border-radius: 20px;
+
+    transition:
+        width 0.4s ease;
+}
+
+
+/* =========================
+   ESTATÍSTICAS
+========================= */
+
+.player-stats {
+    margin-top: 25px;
+
+    padding: 25px;
+
+    background: #1a1b1f;
+
+    border: 1px solid #292a2f;
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+.player-stats h2 {
+    margin-bottom: 20px;
+
+    font-size: 21px;
+}
+
+
+/* =========================
+   CARDS DE ESTATÍSTICAS
+========================= */
+
+.player-stats-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 15px;
+}
+
+
+.player-stat-card {
+    display: block;
+
+    padding: 20px 15px;
+
+    background: #222328;
+
+    border: 1px solid #2c2d32;
+
+    border-radius: 12px;
+
+    text-align: center;
+
+    text-decoration: none;
+
+    color: #ffffff;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease;
+}
+
+
+.player-stat-card:hover {
+    transform: translateY(-4px);
+
+    border-color: #3a3b42;
+}
+
+
+.player-stat-card span {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-size: 22px;
+}
+
+
+.player-stat-card strong {
+    display: block;
+
+    margin-bottom: 5px;
+
+    font-size: 22px;
+
+    color: #ffffff;
+}
+
+
+.player-stat-card small {
+    display: block;
+
+    font-size: 13px;
+
+    color: #8f9198;
+}
+
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media (max-width: 700px) {
+
+    .player-header {
+        flex-direction: column;
+
+        text-align: center;
+
+        gap: 20px;
+    }
+
+    .player-profile-image {
+        width: 130px;
+
+        height: 130px;
+    }
+
+    .player-main-info {
+        width: 100%;
+    }
+
+    .xp-values {
+        font-size: 14px;
+    }
+
+    .player-stats-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media (max-width: 400px) {
+
+    .player-profile {
+        width: 100%;
+    }
+
+    .player-header,
+    .xp-distribution,
+    .player-stats {
+        padding: 20px 15px;
+    }
+
+    .player-profile-image {
+        width: 115px;
+
+        height: 115px;
+    }
+
+    .player-main-info h2 {
+        font-size: 23px;
+    }
+}
+
+
+/* =========================
+   BOTÃO VOLTAR
+========================= */
+
+.back-button {
+    display: inline-block;
+
+    margin-bottom: 20px;
+
+    color: #d7d7d7;
+
+    text-decoration: none;
+
+    font-size: 15px;
+
+    transition:
+        color 0.2s ease;
+}
+
+.back-button:hover {
+    color: #ffffff;
+}
+
+
+/* =========================
+   CARD DE NAVEGAÇÃO
+========================= */
+
+.home-navigation-card {
+
+    display: flex;
+
+    align-items: center;
+
+    width: 100%;
+
+    margin: 30px auto 0;
+
+    padding: 20px 22px;
+
+    background: #1a1b1f;
+
+    border: 1px solid #292a2f;
+
+    border-radius: 16px;
+
+    color: #ffffff;
+
+    text-decoration: none;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.25);
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease;
+}
+
+
+.home-navigation-card:hover {
+
+    transform: translateY(-4px);
+
+    border-color: #3a3b42;
+}
+
+
+/* =========================
+   ÍCONE
+========================= */
+
+.home-navigation-icon {
+
+    font-size: 30px;
+
+    margin-right: 16px;
+}
+
+
+/* =========================
+   CONTEÚDO
+========================= */
+
+.home-navigation-content {
+
+    flex: 1;
+}
+
+
+.home-navigation-content h3 {
+
+    margin-bottom: 5px;
+
+    font-size: 19px;
+
+    font-weight: 600;
+}
+
+
+.home-navigation-content p {
+
+    font-size: 14px;
+
+    color: #8f9198;
+
+    line-height: 1.4;
+}
+
+
+/* =========================
+   SETA
+========================= */
+
+.home-navigation-arrow {
+
+    font-size: 24px;
+
+    color: #8f9198;
+
+    margin-left: 15px;
+
+    transition:
+        transform 0.2s ease,
+        color 0.2s ease;
+}
+
+
+.home-navigation-card:hover
+.home-navigation-arrow {
+
+    transform: translateX(4px);
+
+    color: #ffffff;
+}
+
+/* =========================
+   PÁGINA DE JOGOS
+========================= */
+
+.games-page {
+
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 35px 20px 50px;
+}
+
+
+/* =========================
+   CABEÇALHO
+========================= */
+
+.games-header {
+
+    width: 100%;
+
+    margin-bottom: 20px;
+
+    padding: 18px 20px;
+
+    background: #1a1b1f;
+
+    border: 1px solid #292a2f;
+
+    border-radius: 16px;
+
+    text-align: center;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+
+.games-header h1 {
+
+    margin-bottom: 5px;
+
+    font-size: 22px;
+
+    font-weight: 600;
+}
+
+
+.games-header p {
+
+    font-size: 13px;
+
+    color: #8f9198;
+}
+
+
+/* =========================
+   SEÇÃO DE JOGOS
+========================= */
+
+.games-section {
+
+    width: 100%;
+
+    padding: 25px;
+
+    background: #1a1b1f;
+
+    border: 1px solid #292a2f;
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+
+.games-section h2 {
+
+    margin-bottom: 20px;
+
+    font-size: 20px;
+}
+
+
+/* =========================
+   GRID
+========================= */
+
+.completed-games-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+
+/* =========================
+   CARD DO JOGO
+========================= */
+
+.completed-game-card {
+
+    overflow: hidden;
+
+    background: #222328;
+
+    border: 1px solid #2c2d32;
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.25);
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease;
+}
+
+
+.completed-game-card:hover {
+
+    transform: translateY(-4px);
+
+    border-color: #3a3b42;
+}
+
+
+/* =========================
+   CAPA
+========================= */
+
+.completed-game-cover {
+
+    display: block;
+
+    width: 100%;
+
+    height: 280px;
+
+    object-fit: cover;
+}
+
+
+/* =========================
+   INFORMAÇÕES
+========================= */
+
+.completed-game-info {
+
+    padding: 16px;
+}
+
+
+.completed-game-info h3 {
+
+    margin-bottom: 6px;
+
+    font-size: 17px;
+
+    line-height: 1.3;
+}
+
+
+.completed-game-genre {
+
+    margin-bottom: 10px;
+
+    font-size: 13px;
+
+    color: #8f9198;
+}
+
+
+.completed-game-type {
+
+    display: inline-block;
+
+    padding: 5px 8px;
+
+    background: #1a1b1f;
+
+    border: 1px solid #292a2f;
+
+    border-radius: 7px;
+
+    font-size: 11px;
+
+    color: #b9bac0;
+}
+
+
+/* =========================
+   NENHUM JOGO
+========================= */
+
+.completed-games-empty {
+
+    grid-column: 1 / -1;
+
+    padding: 35px 20px;
+
+    background: #222328;
+
+    border: 1px solid #2c2d32;
+
+    border-radius: 12px;
+
+    text-align: center;
+}
+
+
+.completed-games-empty span {
+
+    display: block;
+
+    margin-bottom: 10px;
+
+    font-size: 30px;
+}
+
+
+.completed-games-empty strong {
+
+    display: block;
+
+    margin-bottom: 5px;
+
+    font-size: 18px;
+}
+
+
+.completed-games-empty small {
+
+    color: #8f9198;
+
+    font-size: 13px;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 800px) {
+
+    .completed-games-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================
+   CELULAR
+========================= */
+
+@media (max-width: 600px) {
+
+    .games-page {
+
+        width: 100%;
+        max-width: 380px;
+        padding: 50px 15px 35px;
+    }
+
+
+    /* =========================
+       BOTÃO VOLTAR
+    ========================= */
+
+    .games-page .back-button {
+
+        display: inline-block;
+        margin-bottom: 35px;
+        font-size: 13px;
+    }
+
+
+    /* =========================
+       CABEÇALHO
+    ========================= */
+
+    .games-header {
+
+        width: 100%;
+
+        max-width: 330px;
+
+        margin: 0 auto 15px;
+
+        padding: 15px;
+
+    }
+
+
+    .games-header h1 {
+
+        font-size: 19px;
+    }
+
+
+    .games-header p {
+
+        font-size: 12px;
+    }
+
+
+    /* =========================
+       SEÇÃO
+    ========================= */
+
+    .games-section {
+
+        width: 100%;
+
+        max-width: 330px;
+
+        margin: 0 auto;
+
+        padding: 18px 15px;
+    }
+
+
+    .games-section h2 {
+
+        font-size: 17px;
+
+        margin-bottom: 15px;
+    }
+
+
+    /* =========================
+       GRID
+    ========================= */
+
+    .completed-games-grid {
+
+        grid-template-columns: 1fr;
+
+        width: 100%;
+
+        max-width: 290px;
+
+        margin: 0 auto;
+    }
+
+
+    /* =========================
+       CARD
+    ========================= */
+
+    .completed-game-card {
+
+        width: 100%;
+
+        border-radius: 13px;
+    }
+
+
+    /* =========================
+       CAPA MENOR
+    ========================= */
+
+    .completed-game-cover {
+
+        width: 100%;
+
+        height: 220px;
+
+        object-fit: cover;
+    }
+
+
+    /* =========================
+       INFORMAÇÕES
+    ========================= */
+
+    .completed-game-info {
+
+        padding: 12px 13px;
+    }
+
+
+    .completed-game-info h3 {
+
+        font-size: 15px;
+
+        margin-bottom: 5px;
+    }
+
+
+    .completed-game-genre {
+
+        font-size: 12px;
+
+        margin-bottom: 8px;
+    }
+
+
+    .completed-game-type {
+
+        padding: 4px 7px;
+
+        font-size: 10px;
+    }
+
+}
+
+
+/* =========================
+   CELULAR PEQUENO
+========================= */
+
+@media (max-width: 400px) {
+
+    .games-page {
+
+        max-width: 350px;
+
+        padding: 35px 12px 30px;
+    }
+
+
+    .games-header {
+
+        max-width: 310px;
+    }
+
+
+    .games-section {
+
+        max-width: 310px;
+
+        padding: 17px 12px;
+    }
+
+
+    .completed-games-grid {
+
+        max-width: 270px;
+    }
+
+
+    .completed-game-cover {
+
+        height: 205px;
+    }
+
+}
+
+
+/* =========================
+   REGISTRAR JOGO CONCLUÍDO
+========================= */
+
+.register-game-card {
+    cursor: pointer;
+}
+
+.register-game-section {
+    width: 100%;
+    max-width: 850px;
+    margin: 20px auto 0;
+}
+
+.register-game-card-content {
+    width: 100%;
+    padding: 25px;
+    background: #1a1b1f;
+    border: 1px solid #292a2f;
+    border-radius: 16px;
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+.register-game-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.register-game-header h2 {
+    margin: 0;
+    font-size: 21px;
+    font-weight: 600;
+}
+
+.register-game-close {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+    padding: 0;
+    background: #222328;
+    border: 1px solid #2c2d32;
+    border-radius: 9px;
+    color: #8f9198;
+    font-size: 22px;
+    line-height: 1;
+    cursor: pointer;
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.register-game-close:hover {
+    background: #292a2f;
+    border-color: #3a3b42;
+    color: #ffffff;
+}
+
+.register-game-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px 18px;
+    text-align: left;
+}
+
+.register-game-form label {
+    display: block;
+    margin-bottom: -7px;
+    font-size: 13px;
+    color: #b9bac0;
+}
+
+.register-game-form select,
+.register-game-form input {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 12px;
+    background: #222328;
+    border: 1px solid #2c2d32;
+    border-radius: 10px;
+    outline: none;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    transition:
+        border-color 0.2s ease,
+        background 0.2s ease;
+}
+
+.register-game-form select:focus,
+.register-game-form input:focus {
+    border-color: #3a3b42;
+    background: #25262b;
+}
+
+.register-game-form select {
+    cursor: pointer;
+}
+
+.register-game-submit {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-height: 46px;
+    margin-top: 5px;
+    padding: 11px 18px;
+    background: #ffffff;
+    border: 1px solid #ffffff;
+    border-radius: 10px;
+    color: #101114;
+    font-size: 14px;
+    font-weight: 700;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+    transition:
+        transform 0.2s ease,
+        background 0.2s ease;
+}
+
+.register-game-submit:hover {
+    transform: translateY(-2px);
+    background: #e8e8e8;
+}
+
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media (max-width: 600px) {
+
+    .register-game-section {
+        width: 100%;
+        max-width: 360px;
+        margin-top: 20px;
+    }
+
+    .register-game-card-content {
+        padding: 20px 16px;
+        border-radius: 14px;
+    }
+
+    .register-game-header {
+        margin-bottom: 20px;
+    }
+
+    .register-game-header h2 {
+        font-size: 18px;
+    }
+
+    .register-game-form {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .register-game-form label {
+        margin-bottom: -3px;
+        font-size: 12px;
+    }
+
+    .register-game-form select,
+    .register-game-form input {
+        min-height: 42px;
+        font-size: 14px;
+    }
+
+    .register-game-submit {
+        margin-top: 8px;
+    }
+
+}
+
+
+@media (max-width: 400px) {
+
+    .register-game-section {
+        max-width: 330px;
+    }
+
+    .register-game-card-content {
+        padding: 18px 14px;
+    }
+
+    .register-game-header h2 {
+        font-size: 17px;
+    }
+
+}
+
+/* =========================
+   ALINHAMENTO DOS CARDS
+   NO CELULAR
+========================= */
+
+@media (max-width: 600px) {
+
+    .month-side {
+        width: 100%;
+        max-width: 360px;
+    }
+
+
+    .month-side .month-card,
+    .ranking-card,
+    .home-navigation-card {
+        width: 100%;
+        max-width: 360px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+}
+
+
+/* =========================
+   CELULARES PEQUENOS
+========================= */
+
+@media (max-width: 400px) {
+
+    .month-side {
+        width: 100%;
+        max-width: 100%;
+    }
+
+
+    .month-side .month-card,
+    .ranking-card,
+    .home-navigation-card {
+        width: 100%;
+        max-width: 100%;
+    }
+
+}
+
+/* =========================================================
+   PÁGINA DE BADGES
+========================================================= */
+
+.badges-page {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+
+/* =========================================================
+   BOTÃO VOLTAR
+========================================================= */
+
+.back-button {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    opacity: 0.85;
+    transition: opacity 0.2s ease;
+}
+
+.back-button:hover {
+    opacity: 1;
+}
+
+
+/* =========================================================
+   RESUMO
+========================================================= */
+
+.badges-summary {
+    margin-bottom: 30px;
+}
+
+.badges-summary h2 {
+    margin: 0 0 6px 0;
+    font-size: 24px;
+}
+
+.badges-summary p {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+
+/* =========================================================
+   SEÇÕES
+========================================================= */
+
+.badges-section {
+    margin-bottom: 35px;
+}
+
+.badges-section h2 {
+    margin: 0 0 16px 0;
+
+    font-size: 19px;
+}
+
+
+/* =========================================================
+   GRID
+========================================================= */
+
+.badges-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fill,
+            minmax(240px, 1fr)
+        );
+
+    gap: 14px;
+}
+
+
+/* =========================================================
+   CARD DA BADGE
+========================================================= */
+
+.badge-card {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-height: 105px;
+    padding: 16px;
+    border-radius: 14px;
+    box-sizing: border-box;
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease;
+}
+
+
+/* =========================================================
+   BADGE DESBLOQUEADA
+========================================================= */
+
+.badge-card.unlocked {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.badge-card.unlocked:hover {
+    transform: translateY(-2px);
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+/* =========================================================
+   RARIDADE - BRONZE
+========================================================= */
+
+.badge-card.rarity-bronze.unlocked {
+    border-color: rgba(205, 127, 50, 0.45);
+}
+
+.badge-card.rarity-bronze.unlocked .badge-icon {
+    background: rgba(205, 127, 50, 0.15);
+}
+
+.badge-card.rarity-bronze.unlocked .badge-details span:first-child {
+    color: #cd7f32;
+}
+
+/* =========================================================
+   RARIDADE - PRATA
+========================================================= */
+
+.badge-card.rarity-prata.unlocked {
+    border-color: rgba(192, 192, 192, 0.45);
+}
+
+.badge-card.rarity-prata.unlocked .badge-icon {
+    background: rgba(192, 192, 192, 0.15);
+}
+
+.badge-card.rarity-prata.unlocked .badge-details span:first-child {
+    color: #c0c0c0;
+}
+
+
+/* =========================================================
+   RARIDADE - OURO
+========================================================= */
+
+.badge-card.rarity-ouro.unlocked {
+    border-color: rgba(255, 215, 0, 0.45);
+}
+
+.badge-card.rarity-ouro.unlocked .badge-icon {
+    background: rgba(255, 215, 0, 0.15);
+}
+
+.badge-card.rarity-ouro.unlocked .badge-details span:first-child {
+    color: #ffd700;
+}
+
+
+/* =========================================================
+   RARIDADE - PLATINA
+========================================================= */
+
+.badge-card.rarity-platina.unlocked {
+    border-color: rgba(135, 206, 235, 0.45);
+}
+
+.badge-card.rarity-platina.unlocked .badge-icon {
+    background: rgba(135, 206, 235, 0.15);
+}
+
+.badge-card.rarity-platina.unlocked .badge-details span:first-child {
+    color: #87ceeb;
+}
+
+
+/* =========================================================
+   BADGE BLOQUEADA
+========================================================= */
+
+.badge-card.locked {
+    background: rgba(255, 255, 255, 0.025);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    opacity: 0.4;
+}
+
+
+/* =========================================================
+   ÍCONE
+========================================================= */
+
+.badge-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+    font-size: 28px;
+}
+
+
+/* =========================================================
+   INFORMAÇÕES
+========================================================= */
+
+.badge-info {
+    min-width: 0;
+    flex: 1;
+}
+
+.badge-info h3 {
+    margin: 0 0 6px 0;
+    font-size: 15px;
+    line-height: 1.2;
+    margin-left: 10px;
+}
+
+.badge-info p {
+    margin: 0 0 10px 0;
+    font-size: 12px;
+    line-height: 1.4;
+    opacity: 0.7;
+    margin-left: 10px;
+}
+
+
+/* =========================================================
+   RARIDADE + XP
+========================================================= */
+
+.badge-details {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 11px;
+    text-transform: capitalize;
+    opacity: 0.65;
+    margin-left: 10px;
+}
+
+
+/* =========================================================
+   CELULAR
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .badges-page {
+        width: 100%;
+        padding-left: 12px;
+        padding-right: 12px;
+        box-sizing: border-box;
+    }
+
+
+    .badges-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+
+    .badges-section {
+        margin-bottom: 28px;
+    }
+
+
+    .badges-section h2 {
+        font-size: 17px;
+    }
+
+
+    .badge-card {
+        min-height: 95px;
+        padding: 14px;
+    }
+
+
+    .badge-icon {
+        width: 52px;
+        height: 52px;
+        font-size: 25px;
+    }
+
+}

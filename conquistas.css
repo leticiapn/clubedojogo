@@ -1,0 +1,403 @@
+/* =========================
+   CONFIGURAÇÕES GERAIS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    min-height: 100vh;
+
+    font-family: Arial, sans-serif;
+
+    background: #101114;
+
+    color: #ffffff;
+}
+
+
+/* =========================
+   PÁGINA
+========================= */
+
+.achievements-page {
+
+    width: 100%;
+
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    padding: 40px 20px 60px;
+}
+
+
+/* =========================
+   CABEÇALHO
+========================= */
+
+.achievements-header {
+
+    text-align: center;
+
+    margin-bottom: 35px;
+}
+
+.achievements-header h1 {
+
+    font-size: 32px;
+
+    margin-bottom: 10px;
+}
+
+.achievements-header p {
+
+    color: #8f9198;
+
+    font-size: 16px;
+}
+
+
+/* =========================
+   BOTÃO VOLTAR
+========================= */
+
+.back-button {
+
+    display: inline-block;
+
+    margin-bottom: 25px;
+
+    color: #d7d7d7;
+
+    text-decoration: none;
+
+    font-size: 15px;
+
+    transition: color 0.2s ease;
+}
+
+.back-button:hover {
+
+    color: #ffffff;
+}
+
+
+/* =========================
+   RESUMO
+========================= */
+
+.achievements-summary {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(5, 1fr);
+
+    gap: 12px;
+
+    margin-bottom: 40px;
+}
+
+
+.summary-card {
+
+    padding: 18px 12px;
+
+    background: #1a1b1f;
+
+    border: 1px solid #292a2f;
+
+    border-radius: 14px;
+
+    text-align: center;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+
+.summary-card strong {
+
+    display: block;
+
+    font-size: 24px;
+
+    margin-bottom: 6px;
+}
+
+
+.summary-card span {
+
+    color: #b9bac0;
+
+    font-size: 14px;
+}
+
+
+/* =========================
+   SEÇÕES
+========================= */
+
+.achievement-section {
+
+    margin-bottom: 45px;
+}
+
+
+.section-title {
+
+    margin-bottom: 20px;
+}
+
+
+.section-title h2 {
+
+    font-size: 23px;
+
+    margin-bottom: 7px;
+}
+
+
+.section-title p {
+
+    color: #8f9198;
+
+    font-size: 14px;
+}
+
+
+/* =========================
+   GRID
+========================= */
+
+.achievements-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 16px;
+}
+
+
+/* =========================
+   CARD
+========================= */
+
+.achievement-card {
+
+    padding: 20px;
+
+    background: #1a1b1f;
+
+    border: 1px solid #292a2f;
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.25);
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease;
+}
+
+
+.achievement-card:hover {
+
+    transform: translateY(-4px);
+
+    border-color: #3a3b42;
+}
+
+
+/* =========================
+   RARIDADE
+========================= */
+
+.achievement-rarity {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    margin-bottom: 14px;
+
+    color: #aeb0b7;
+
+    font-size: 13px;
+}
+
+
+/* =========================
+   NOME
+========================= */
+
+.achievement-card h3 {
+
+    font-size: 18px;
+
+    line-height: 1.3;
+
+    margin-bottom: 10px;
+}
+
+
+/* =========================
+   DESCRIÇÃO
+========================= */
+
+.achievement-card p {
+
+    color: #c6c7cb;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+
+    min-height: 42px;
+}
+
+
+/* =========================
+   XP
+========================= */
+
+.achievement-xp {
+
+    margin-top: 18px;
+
+    padding-top: 12px;
+
+    border-top: 1px solid #292a2f;
+
+    color: #8f9198;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+
+/* =========================
+   TABLETS
+========================= */
+
+@media (max-width: 800px) {
+
+    .achievements-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================
+   CELULARES
+========================= */
+
+@media (max-width: 600px) {
+
+    .achievements-page {
+
+        padding:
+            30px 15px 50px;
+    }
+
+
+    .achievements-header h1 {
+
+        font-size: 27px;
+    }
+
+
+    .achievements-summary {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+
+    .summary-card:first-child {
+
+        grid-column:
+            span 2;
+    }
+
+
+    .achievements-grid {
+
+        grid-template-columns:
+            1fr;
+    }
+
+
+    .achievement-card {
+
+        padding: 18px;
+    }
+
+}
+
+
+/* =========================
+   CELULARES PEQUENOS
+========================= */
+
+@media (max-width: 400px) {
+
+    .achievements-page {
+
+        padding:
+            25px 12px 45px;
+    }
+
+
+    .achievements-header h1 {
+
+        font-size: 24px;
+    }
+
+
+    .summary-card {
+
+        padding:
+            15px 10px;
+    }
+
+}
+
+/* =========================
+   STATUS DA CONQUISTA
+========================= */
+
+.achievement-status {
+
+    margin-top: 12px;
+
+    font-size: 13px;
+
+    color: #8f9198;
+}
+
+
+.achievement-card.unlocked {
+
+    border-color: #3a3b42;
+}
+
+
+.achievement-card.locked {
+
+    opacity: 0.55;
+}

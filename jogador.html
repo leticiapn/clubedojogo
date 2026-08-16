@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jogador — Clube do Jogo</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="home">
+
+        <header class="welcome">
+
+            <h1 id="playerName">Jogador</h1>
+
+            <div class="welcome-divider"></div>
+
+        </header>
+
+
+        <section class="player-profile">
+
+            <a href="jogadores.html" class="back-button">
+                 ← Voltar para Jogadores
+            </a>
+
+
+            <!-- =========================
+                 CABEÇALHO DO JOGADOR
+            ========================== -->
+
+            <div class="player-header">
+
+                <span id="playerXP" class="player-total-xp">
+                    0 XP
+                 </span>
+
+                <img
+                    id="playerImage"
+                    src="assets/images/leticia-icon.png"
+                    alt="Foto do jogador"
+                    class="player-profile-image"
+                >
+
+
+                <div class="player-main-info">
+
+                    <h2 id="playerLevel">Nível 1</h2>
+
+                    <p id="playerPrestige">Prestígio 0</p>
+
+                    <div class="player-xp">
+
+                        <div class="xp-values">
+                            <span id="currentLevelXP">0 XP</span>
+
+                            <span id="nextLevelXP">
+                                200 XP
+                            </span>
+                        </div>
+
+
+                        <div class="xp-bar">
+
+                            <div
+                                id="xpProgress"
+                                class="xp-progress"
+                            ></div>
+
+                        </div>
+
+
+                        <p id="xpRemaining">
+                            200 XP para o próximo nível
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- =========================
+                 DISTRIBUIÇÃO DE XP
+            ========================== -->
+
+            <section class="xp-distribution">
+
+                <h2>Distribuição de XP</h2>
+
+
+                <div class="xp-category">
+
+                    <div class="xp-category-header">
+
+                        <span>🎮 Jogos</span>
+
+                        <strong id="gamesXP">
+                            0 XP
+                        </strong>
+
+                    </div>
+
+
+                    <div class="category-bar">
+
+                        <div
+                            id="gamesXPProgress"
+                            class="category-progress"
+                        ></div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="xp-category">
+
+                    <div class="xp-category-header">
+
+                        <span>🏆 Conquistas</span>
+
+                        <strong id="achievementsXP">
+                            0 XP
+                        </strong>
+
+                    </div>
+
+
+                    <div class="category-bar">
+
+                        <div
+                            id="achievementsXPProgress"
+                            class="category-progress"
+                        ></div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="xp-category">
+
+                    <div class="xp-category-header">
+
+                        <span>🏅 Badges</span>
+
+                        <strong id="badgesXP">
+                            0 XP
+                        </strong>
+
+                    </div>
+
+
+                    <div class="category-bar">
+
+                        <div
+                            id="badgesXPProgress"
+                            class="category-progress"
+                        ></div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- =========================
+                 ESTATÍSTICAS
+            ========================== -->
+
+            <section class="player-stats">
+
+                <h2>Estatísticas</h2>
+
+
+                <div class="player-stats-grid">
+
+                    <a href="#" id="gamesLink" class="player-stat-card">
+
+                        <span>🎮</span>
+
+                        <strong id="gamesPlayed">
+                            0
+                        </strong>
+
+                        <small>
+                            Jogos concluídos
+                        </small>
+
+                    </a>
+
+
+                    <a href="#" id="achievementsLink" class="player-stat-card">
+
+                        <span>🏆</span>
+
+                        <strong id="achievementsCount">
+                            0
+                        </strong>
+
+                        <small>
+                            Conquistas
+                        </small>
+
+                    </a>
+
+
+                    <a href="#" id="badgesLink" class="player-stat-card">
+
+                        <span>🏅</span>
+
+                        <strong id="badgesCount">
+                            0
+                        </strong>
+
+                        <small>
+                            Badges
+                        </small>
+
+                    </a>
+
+                </div>
+
+            </section>
+
+
+        </section>
+
+    </main>
+
+    <script src="club-games.js"></script>
+    <script src="player-games.js"></script>
+    <script src="game-date.js"></script>
+    <script src="game-utils.js"></script>
+    <script src="monthly-rules.js"></script>
+    <script src="game-xp.js"></script>
+
+    <script src="achievements.js"></script>
+    <script src="player-achievements.js"></script>
+    <script src="achievement-xp.js"></script>
+
+    <script src="badges.js"></script>
+    <script src="player-badges.js"></script>
+    <script src="badge-logic.js"></script>
+
+    <script src="player.js"></script>
+
+    </body>
+
+</html>

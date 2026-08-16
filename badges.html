@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Badges — Clube do Jogo</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+    <main class="home">
+
+        <!-- =========================
+             CABEÇALHO
+        ========================== -->
+
+        <header class="welcome">
+
+            <h1 id="playerName">
+                Badges
+            </h1>
+
+            <div class="welcome-divider"></div>
+
+        </header>
+
+
+        <!-- =========================
+             PÁGINA DE BADGES
+        ========================== -->
+
+        <section class="badges-page">
+
+            <a
+                href="#"
+                id="backToPlayer"
+                class="back-button"
+            >
+                ← Voltar para o jogador
+            </a>
+
+
+            <!-- =========================
+                 RESUMO
+            ========================== -->
+
+            <section class="badges-summary">
+
+                <h2>Badges</h2>
+
+                <p id="badgesSummary">
+                    0 badges desbloqueadas
+                </p>
+
+            </section>
+
+
+            <!-- =========================
+                 BADGES DE GÊNERO
+            ========================== -->
+
+            <section class="badges-section">
+
+                <h2>Badges de Gênero</h2>
+
+                <div
+                    id="genreBadges"
+                    class="badges-grid"
+                ></div>
+
+            </section>
+
+
+            <!-- =========================
+                 BADGES DE MÉRITO - JOGOS
+            ========================== -->
+
+            <section class="badges-section">
+
+                <h2>Badges de Mérito — Jogos</h2>
+
+                <div
+                    id="gameMeritBadges"
+                    class="badges-grid"
+                ></div>
+
+            </section>
+
+
+            <!-- =========================
+                 BADGES DE MÉRITO - JOGADORES
+            ========================== -->
+
+            <section class="badges-section">
+
+                <h2>Badges de Mérito — Jogadores</h2>
+
+                <div
+                    id="playerMeritBadges"
+                    class="badges-grid"
+                ></div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         SCRIPTS
+    ========================== -->
+
+    <script src="badges.js"></script>
+    <script src="player-achievements.js"></script>
+    <script src="badges-page.js"></script>
+
+</body>
+
+</html>
